@@ -86,6 +86,12 @@ AI Product Builder · Educator · Data Analyst
 | `references/humanize-korean.md` | epoko77-ai/im-not-ai v2.3.2 기반, MIT License |
 | `references/frontend-design.md`, `references/theme-factory.md`, `references/themes/` | Anthropic 예제 스킬, Apache License 2.0 |
 
-- 학교·연수·개인 작업 등 비영리 목적으로 쓰고 고치고 나눌 수 있습니다. 나눌 때는 위 출처를 함께 표시해 주세요.
+- 학교·연수·개인 작업 등 비영리 목적으로 쓰고 고치고 나눌 수 있습니다.
+- **다른 곳에 공유하거나 변형해서 쓸 때는 원제작자 이름 `송동석 (Songpro)`을 반드시 표기**하고, 고쳤다면 고친 사람과 내용을 함께 적습니다.
+
+  ```text
+  원제작자: 송동석 (Songpro) · 출처: 송프로 스킬 모음 https://github.com/codersongpro/skill (CC BY-NC 4.0)
+  수정: ○○○ · 수정 내용: ○○○   ← 변형했을 때만
+  ```
 - 판매·유료 강의 교재·상업 서비스 탑재는 사전 동의가 필요합니다.
-- 전문과 표준 제작자 표기: [codersongpro/skill · LICENSE.md](https://github.com/codersongpro/skill/blob/main/LICENSE.md) (7항), 외부 자료 고지: [`references/licenses/`](skills/songpro-landing/references/licenses/)
+- 전문과 표준 제작자 표기: [codersongpro/skill · LICENSE.md](https://github.com/codersongpro/skill/blob/main/LICENSE.md) (5항 원제작자 표기, 7항 표준 제작자 표기), 외부 자료 고지: [`references/licenses/`](skills/songpro-landing/references/licenses/)
