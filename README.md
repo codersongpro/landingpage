@@ -3,6 +3,8 @@
 직접 만든 앱·도구, 연수·행사·공모전 소개 페이지를 프로젝트에 맞춰 만들어 주는 Claude 스킬입니다.
 정해진 테마 없이 대상·분위기·실제 앱 화면을 보고 디자인과 폰트를 매번 새로 고릅니다.
 
+> **기준 저장소는 [codersongpro/skill](https://github.com/codersongpro/skill)입니다.** 이 저장소는 Claude Code 플러그인 배포용 사본이며, 스킬 수정은 skill 저장소에서 한 뒤 `bash scripts/sync-from-skill.sh` 로 가져옵니다.
+
 - 호출어: `랜딩페이지 제작`, `/랜딩페이지 제작`
 - 흐름: 인터뷰 → 디자인 고르기 → 문구 먼저 → 만들기(HTML 한 파일) → 자동 점검 → 전달
 
@@ -62,22 +64,28 @@ landingpage/
 │       ├── theme-showcase.pdf
 │       ├── themes/               # 10가지 색 테마
 │       └── licenses/             # 포함 자료의 출처·라이선스
+├── scripts/sync-from-skill.sh    # 기준 저장소(skill)에서 스킬 가져오기
 ├── install.sh                    # macOS · Linux · Git Bash 설치
 ├── install.ps1                   # Windows PowerShell 설치
 ├── INSTALL.md
 └── README.md
 ```
 
-## 라이선스
+## 만든 사람 · 저작권 · 이용 약관
 
-- `SKILL.md`, `scripts/`, `references/security-check.md`, `references/design-examples.md`, 설치 스크립트: © 2026 송동석(Songpro). 허락 없이 복제·재배포할 수 없습니다.
-- `references/humanize-korean.md`: epoko77-ai/im-not-ai v2.3.2 기반, MIT License
-- `references/frontend-design.md`, `references/theme-factory.md`, `references/themes/`: Anthropic 예제 스킬, Apache License 2.0
-
-자세한 내용은 [`skills/songpro-landing/references/licenses/`](skills/songpro-landing/references/licenses/)를 참고하세요.
-
-## 만든 사람
-
+```text
 송동석 (Songpro / Dustin)
 AI Product Builder · Educator · Data Analyst
 즐거움은 더하고, 불편함은 덜고.
+© 2026 송동석 (Songpro). CC BY-NC 4.0 · 비영리 사용·수정·공유 가능(출처 표시) · 상업적 이용은 사전 동의 필요
+```
+
+| 대상 | 라이선스 |
+|---|---|
+| `SKILL.md`, `scripts/`, `references/security-check.md`, `references/design-examples.md`, 설치 스크립트 | © 2026 송동석(Songpro), [CC BY-NC 4.0](https://github.com/codersongpro/skill/blob/main/LICENSE.md) |
+| `references/humanize-korean.md` | epoko77-ai/im-not-ai v2.3.2 기반, MIT License |
+| `references/frontend-design.md`, `references/theme-factory.md`, `references/themes/` | Anthropic 예제 스킬, Apache License 2.0 |
+
+- 학교·연수·개인 작업 등 비영리 목적으로 쓰고 고치고 나눌 수 있습니다. 나눌 때는 위 출처를 함께 표시해 주세요.
+- 판매·유료 강의 교재·상업 서비스 탑재는 사전 동의가 필요합니다.
+- 전문과 표준 제작자 표기: [codersongpro/skill · LICENSE.md](https://github.com/codersongpro/skill/blob/main/LICENSE.md) (7항), 외부 자료 고지: [`references/licenses/`](skills/songpro-landing/references/licenses/)

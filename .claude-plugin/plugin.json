@@ -5,7 +5,15 @@
   "author": {
     "name": "송동석 (Songpro)"
   },
-  "homepage": "https://github.com/codersongpro/landingpage",
+  "homepage": "https://github.com/codersongpro/skill",
   "repository": "https://github.com/codersongpro/landingpage",
-  "keywords": ["landing-page", "랜딩페이지", "korean", "education", "교사", "html"]
+  "keywords": [
+    "landing-page",
+    "랜딩페이지",
+    "korean",
+    "education",
+    "교사",
+    "html"
+  ],
+  "license": "CC-BY-NC-4.0"
 }
